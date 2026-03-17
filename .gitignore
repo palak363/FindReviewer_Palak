@@ -1,0 +1,5 @@
+downloaded_papers/*.pdf
+.env 
+venv/ 
+venv/ 
+.env 

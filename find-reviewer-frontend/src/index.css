@@ -1,0 +1,64 @@
+/* index.css */
+/* 
+  Global CSS resets and variable definitions
+  for consistent styling across the app.
+*/
+
+:root {
+  /* Color palette */
+  --color-bg: #f8fafc;
+  /* Lighter neutral background */
+  --color-primary: #003366;
+  /* Dark navy or steel blue */
+  --color-accent: #0066cc;
+  /* Brighter accent for buttons/links */
+  --color-card-bg: #ffffff;
+  /* White card background */
+  --color-text-main: #333;
+  /* Dark text */
+  --color-text-muted: #6c757d;
+  /* Muted text (gray) */
+  --color-border: #ddd;
+
+  /* Spacing scale (rem-based) */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+
+  /* Font sizes */
+  --font-size-base: 16px;
+  --font-size-large: 1.25rem;
+  --font-size-small: 0.875rem;
+}
+
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-main);
+  font-size: var(--font-size-base);
+}
+
+/* Utility classes for spacing */
+.mt-sm {
+  margin-top: var(--spacing-sm);
+}
+
+.mt-md {
+  margin-top: var(--spacing-md);
+}
+
+.mb-sm {
+  margin-bottom: var(--spacing-sm);
+}
+
+.mb-md {
+  margin-bottom: var(--spacing-md);
+}
